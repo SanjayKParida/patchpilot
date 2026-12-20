@@ -18,6 +18,12 @@ the engineering context and `PATCHPILOT.md` for the product notes.
 
 ---
 
+## Architecture
+
+![PatchPilot high-level design](docs/architecture.png)
+
+---
+
 ## Requirements
 
 - Python 3.12+ and the virtualenv in `backend/.venv`
